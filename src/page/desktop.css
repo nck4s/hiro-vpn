@@ -1,0 +1,3415 @@
+:root{
+  --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+}
+
+.desktop-page .main-container{
+  overflow: hidden;
+}
+
+.desktop-page .main-container, .desktop-page .main-container *{
+  box-sizing: border-box;
+}
+
+.desktop-page input, .desktop-page select, .desktop-page textarea, .desktop-page button{
+  outline: 0;
+}
+
+.desktop-page .main-container{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  position: relative;
+  width: 1920px;
+  margin: 0 auto;
+  padding: 0 372px 0 372px;
+  background: #1e2025;
+  overflow: hidden;
+}
+.desktop-page .header-int{
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  min-width: 0;
+  height: 80px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+}
+.desktop-page .left-side{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 1;
+}
+.desktop-page .logo{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 118px;
+  z-index: 2;
+}
+.desktop-page .name-hiro{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  width: 100px;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 44px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  z-index: 3;
+}
+.desktop-page .name-vpn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 18px;
+  height: 36px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 18px;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(-90deg);
+  z-index: 4;
+}
+.desktop-page .button-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 5;
+  border-radius: 40px;
+}
+.desktop-page .name-faq{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 6;
+}
+.desktop-page .button-container-1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 7;
+  border-radius: 40px;
+}
+.desktop-page .name-tariffs{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 8;
+}
+.desktop-page .button-container-2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 176px;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  background: #ff0633;
+  z-index: 9;
+  border-radius: 40px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .name-download{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 10;
+}
+.desktop-page .right-side{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 11;
+}
+.desktop-page .button-container-3{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 12;
+  border-radius: 40px;
+}
+.desktop-page .name-blog{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 13;
+}
+.desktop-page .button-container-4{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  background: #1e2025;
+  border: 1px solid #fdfdfd;
+  z-index: 14;
+  border-radius: 40px;
+}
+.desktop-page .name-account{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 15;
+}
+.desktop-page .language-select{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 113px;
+  height: 48px;
+  z-index: 16;
+  overflow: hidden;
+}
+.desktop-page .button-container-5{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 112px;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 17;
+  border-radius: 40px;
+}
+.desktop-page .name-ru{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 18;
+}
+.desktop-page .arrow-icons{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/H9434T9q82.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 19;
+  overflow: hidden;
+}
+.desktop-page .language-container{
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 32px;
+  position: relative;
+  width: 228px;
+  padding: 32px 32px 32px 32px;
+  background: #1e2025;
+  border: 1px solid #fdfdfd;
+  z-index: 20;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .language-list{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 164px;
+  z-index: 21;
+}
+.desktop-page .select-cards{
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  min-width: 0;
+  padding: 10px 16px 10px 16px;
+  background: #fdfdfd;
+  z-index: 22;
+  border-radius: 8px;
+}
+.desktop-page .language-container-6{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 12px;
+  position: relative;
+  z-index: 23;
+}
+.desktop-page .language-england{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/oVFsgxGdt7.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 24;
+  overflow: hidden;
+}
+.desktop-page .name-english{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  width: 134px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 25;
+}
+.desktop-page .select-cards-7{
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  min-width: 0;
+  padding: 10px 16px 10px 16px;
+  z-index: 26;
+}
+.desktop-page .language-container-8{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 12px;
+  position: relative;
+  z-index: 27;
+}
+.desktop-page .language-russia{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/3t32zU6crn.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 28;
+  overflow: hidden;
+}
+.desktop-page .name-russian{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  width: 134px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 29;
+}
+.desktop-page .scroll-container{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  min-width: 0;
+  z-index: 30;
+}
+.desktop-page .block-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 32px;
+  position: relative;
+  padding: 40px 0 40px 0;
+  z-index: 31;
+}
+.desktop-page .name-account-9{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 64px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 64px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  z-index: 32;
+}
+.desktop-page .header-container{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 33;
+}
+.desktop-page .name-quests{
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 44px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 34;
+}
+.desktop-page .ico-button{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  width: 44px;
+  padding: 10px 10px 10px 10px;
+  z-index: 35;
+}
+.desktop-page .close-icons{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/kvjTbMuPEE.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 36;
+  overflow: hidden;
+}
+.desktop-page .list-container{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 32px;
+  position: relative;
+  z-index: 37;
+}
+.desktop-page .list-container-a{
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  z-index: 38;
+}
+.desktop-page .gift-container{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  padding: 24px 24px 24px 24px;
+  border: 2px solid #2e3139;
+  z-index: 39;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .body-container{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 40;
+}
+.desktop-page .inf-container{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 41;
+}
+.desktop-page .name-wheel-of-fortune{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 42;
+}
+.desktop-page .text-win-bonuses-daily-for-vpn{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 528px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 43;
+}
+.desktop-page .img-container{
+  flex-shrink: 0;
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  top: 50%;
+  right: 0;
+  transform: translate(0, -50%);
+  z-index: 44;
+}
+.desktop-page .group-mask{
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  top: -6px;
+  left: -6px;
+  z-index: 45;
+  -webkit-mask-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/Bikm4recSG.png);
+  -webkit-mask-size: cover;
+}
+.desktop-page .rectangle-container{
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  top: 50%;
+  left: 50%;
+  background: #ff0633;
+  transform: translate(-50%, -50%);
+  z-index: 46;
+}
+.desktop-page .img-container-b{
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  top: 50%;
+  left: 50%;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/cBqOe8JvOY.png)
+    no-repeat center;
+  background-size: cover;
+  transform: translate(-50%, -50%);
+  z-index: 47;
+  overflow: hidden;
+}
+.desktop-page .gift-list{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 48;
+}
+.desktop-page .cards-gifts{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #ff0633;
+  z-index: 49;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.15);
+}
+.desktop-page .free-discount{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 50;
+}
+.desktop-page .img{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/5zGrb8TPGD.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 51;
+}
+.desktop-page .text-10{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 52;
+}
+.desktop-page .cards-gifts-c{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 53;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .free-free{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 54;
+}
+.desktop-page .img-d{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/D8yLe1iSWE.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 55;
+}
+.desktop-page .text-12{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 56;
+}
+.desktop-page .cards-gifts-e{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 57;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .free-discount-f{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 58;
+}
+.desktop-page .img-10{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/UKRr2kaDTt.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 59;
+}
+.desktop-page .text-14{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 60;
+}
+.desktop-page .cards-gifts-11{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 61;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .free-discount-12{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 62;
+}
+.desktop-page .img-13{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/HKZmwT3vDW.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 63;
+}
+.desktop-page .text-16{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 64;
+}
+.desktop-page .cards-gifts-14{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 65;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .free-free-15{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 66;
+}
+.desktop-page .img-16{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/0waxMbj8Cf.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 67;
+}
+.desktop-page .text-18{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 68;
+}
+.desktop-page .union{
+  flex-shrink: 0;
+  position: absolute;
+  width: 120px;
+  height: 208px;
+  top: 50%;
+  left: 50%;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/Lb320THJpU.png)
+    no-repeat center;
+  background-size: cover;
+  transform: translate(-50%, -50%);
+  z-index: 85;
+}
+.desktop-page .cards-gifts-17{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 69;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .free-discount-18{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 70;
+}
+.desktop-page .img-19{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/GYtiywAVLV.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 71;
+}
+.desktop-page .text-1a{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 72;
+}
+.desktop-page .cards-gifts-1a{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 73;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .free-try{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 74;
+}
+.desktop-page .img-1b{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/VCjmG84yMW.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 75;
+}
+.desktop-page .tomorrow{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 76;
+}
+.desktop-page .cards-gifts-1c{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 77;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .free-discount-1d{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 78;
+}
+.desktop-page .img-1e{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/pvC34vV0P9.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 79;
+}
+.desktop-page .text-1e{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 80;
+}
+.desktop-page .cards-gifts-1f{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 81;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .free-discount-20{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 82;
+}
+.desktop-page .img-21{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/BRdshphovf.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 83;
+}
+.desktop-page .text-20{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 84;
+}
+.desktop-page .list-btn{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 86;
+}
+.desktop-page .btn-button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  background: #ff0633;
+  z-index: 87;
+  border-radius: 40px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .try-luck{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 88;
+}
+.desktop-page .icons-featured-seasonal-and-gifts{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/zengiQxeqF.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 89;
+  overflow: hidden;
+}
+.desktop-page .days{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 90;
+}
+.desktop-page .spin-wheel{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 528px;
+  height: 40px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 91;
+}
+.desktop-page .progress-days{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  border: 1px solid #2e3139;
+  z-index: 92;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.desktop-page .progress-bar{
+  flex-shrink: 0;
+  position: absolute;
+  width: 87px;
+  top: 21px;
+  bottom: 21px;
+  left: -1px;
+  background: #ff0633;
+  z-index: 93;
+}
+.desktop-page .day{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 94;
+}
+.desktop-page .day-22{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 95;
+}
+.desktop-page .day-23{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 96;
+}
+.desktop-page .day-24{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 97;
+}
+.desktop-page .day-25{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 98;
+}
+.desktop-page .span{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 99;
+}
+.desktop-page .day-26{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 100;
+}
+.desktop-page .span-27{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 101;
+}
+.desktop-page .day-28{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 102;
+}
+.desktop-page .span-29{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 103;
+}
+.desktop-page .day-2a{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 104;
+}
+.desktop-page .span-2b{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 105;
+}
+.desktop-page .final{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  position: relative;
+  z-index: 106;
+}
+.desktop-page .span-2c{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  width: 44.429px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 108;
+}
+.desktop-page .img-2d{
+  flex-shrink: 0;
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  top: 50%;
+  left: 50%;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/QQs36QQtqU.png)
+    no-repeat center;
+  background-size: cover;
+  transform: translate(-50%, -50%);
+  z-index: 107;
+}
+.desktop-page .share{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  padding: 0 24px 24px 24px;
+  background: #fdfdfd;
+  z-index: 109;
+}
+.desktop-page .body{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  z-index: 110;
+}
+.desktop-page .head{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 111;
+}
+.desktop-page .btn-button-2e{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 112;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 113;
+}
+.desktop-page .span-2f{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 114;
+}
+.desktop-page .span-30{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 528px;
+  height: 100px;
+  color: #2e3139;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 115;
+}
+.desktop-page .btn-button-31{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 40px;
+  padding: 8px 16px 8px 16px;
+  background: #ff0633;
+  z-index: 116;
+  border-radius: 40px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .button-32{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 117;
+}
+.desktop-page .list{
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  z-index: 118;
+}
+.desktop-page .share-33{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 16px;
+  position: relative;
+  width: 365px;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 119;
+  border-radius: 8px;
+}
+.desktop-page .body-34{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  min-width: 0;
+  z-index: 120;
+}
+.desktop-page .head-35{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 121;
+}
+.desktop-page .btn-button-36{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 122;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .button-37{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 123;
+}
+.desktop-page .span-38{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 124;
+}
+.desktop-page .span-39{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 317px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 125;
+}
+.desktop-page .btn-button-3a{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  min-width: 0;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 126;
+  border-radius: 40px;
+}
+.desktop-page .button-3b{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 127;
+}
+.desktop-page .share-3c{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 16px;
+  position: relative;
+  width: 365px;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 148;
+  border-radius: 8px;
+}
+.desktop-page .body-3d{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  min-width: 0;
+  z-index: 149;
+}
+.desktop-page .head-3e{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 150;
+}
+.desktop-page .btn-button-3f{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 151;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .button-40{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 152;
+}
+.desktop-page .span-41{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 153;
+}
+.desktop-page .span-42{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 317px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 154;
+}
+.desktop-page .btn-button-43{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  min-width: 0;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 155;
+  border-radius: 40px;
+}
+.desktop-page .button-44{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 156;
+}
+.desktop-page .share-45{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 16px;
+  position: relative;
+  width: 365px;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 128;
+  border-radius: 8px;
+}
+.desktop-page .body-46{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  min-width: 0;
+  z-index: 129;
+}
+.desktop-page .head-47{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 130;
+}
+.desktop-page .btn-button-48{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 131;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .button-49{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 132;
+}
+.desktop-page .span-4a{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 133;
+}
+.desktop-page .span-4b{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 317px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 134;
+}
+.desktop-page .btn-button-4c{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  min-width: 0;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 135;
+  border-radius: 40px;
+}
+.desktop-page .button-4d{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 136;
+}
+.desktop-page .icons-share{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/afBxx2mba7.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 137;
+}
+.desktop-page .share-4e{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 16px;
+  position: relative;
+  width: 365px;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 157;
+  border-radius: 8px;
+}
+.desktop-page .body-4f{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  min-width: 0;
+  z-index: 158;
+}
+.desktop-page .head-50{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 159;
+}
+.desktop-page .btn-button-51{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 160;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .span-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 161;
+}
+.desktop-page .span-oceni-nas-v-yandeks-kartah{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 162;
+}
+.desktop-page .span-podelis-vpechatleniem{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 317px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 163;
+}
+.desktop-page .btn-button-52{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  min-width: 0;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 164;
+  border-radius: 40px;
+}
+.desktop-page .span-ozenit{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 165;
+}
+.desktop-page .share-53{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 16px;
+  position: relative;
+  width: 365px;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 138;
+  border-radius: 8px;
+}
+.desktop-page .body-54{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  min-width: 0;
+  z-index: 139;
+}
+.desktop-page .head-55{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 140;
+}
+.desktop-page .btn-button-56{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 141;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .span-button-57{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 142;
+}
+.desktop-page .span-podderzhite-nas-laikami{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 143;
+}
+.desktop-page .span-postavte-laiki-kommentariyam{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 317px;
+  height: 60px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 144;
+}
+.desktop-page .btn-button-58{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  min-width: 0;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 145;
+  border-radius: 40px;
+}
+.desktop-page .span-podderzhat{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 146;
+}
+.desktop-page .icons-google-play{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/PXPx5KZgAK.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 147;
+  overflow: hidden;
+}
+.desktop-page .share-59{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 16px;
+  position: relative;
+  width: 365px;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 166;
+  border-radius: 8px;
+}
+.desktop-page .body-5a{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  min-width: 0;
+  z-index: 167;
+}
+.desktop-page .head-5b{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 168;
+}
+.desktop-page .btn-button-5c{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 169;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.desktop-page .span-button-5d{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 170;
+}
+.desktop-page .span-podpisatsya-na-tg-kanal{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 171;
+}
+.desktop-page .span-podpishites-na-kanal-hirovpn{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 317px;
+  height: 60px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 172;
+}
+.desktop-page .btn-button-5e{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  min-width: 0;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 173;
+  border-radius: 40px;
+}
+.desktop-page .span-podpisatsya{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 174;
+}
+.desktop-page .icons-telegram{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/GVEsFLem6b.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 175;
+  overflow: hidden;
+}
+.desktop-page .int-footer{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  padding: 40px 0 24px 0;
+  background: #1e2025;
+  border-right: 2px solid #2e3139;
+  border-bottom: 2px solid #2e3139;
+  border-left: 2px solid #2e3139;
+  z-index: 176;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+}
+.desktop-page .list-5f{
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 48px;
+  position: relative;
+  padding: 0 24px 0 24px;
+  z-index: 177;
+}
+.desktop-page .links-page{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 178;
+}
+.desktop-page .logo-60{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 65px;
+  z-index: 179;
+}
+.desktop-page .span-hiro{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  width: 55px;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  z-index: 180;
+}
+.desktop-page .span-vpn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 10px;
+  height: 20px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 9.818181991577148px;
+  font-weight: 400;
+  line-height: 9.818px;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(-90deg);
+  z-index: 181;
+}
+.desktop-page .links{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 182;
+}
+.desktop-page .btn-button-61{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 33px;
+  height: 48px;
+  z-index: 183;
+  border-radius: 40px;
+}
+.desktop-page .span-faq{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 184;
+}
+.desktop-page .btn-button-62{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 71px;
+  height: 48px;
+  z-index: 185;
+  border-radius: 40px;
+}
+.desktop-page .span-tarify{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 186;
+}
+.desktop-page .btn-button-63{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 42px;
+  height: 48px;
+  z-index: 187;
+  border-radius: 40px;
+}
+.desktop-page .span-blog{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 188;
+}
+.desktop-page .btn-button-64{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 74px;
+  height: 48px;
+  z-index: 189;
+  border-radius: 40px;
+}
+.desktop-page .span-routery{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 190;
+}
+.desktop-page .btn-button-65{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 99px;
+  height: 48px;
+  z-index: 191;
+  border-radius: 40px;
+}
+.desktop-page .span-partneryam{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 192;
+}
+.desktop-page .btn-button-66{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 75px;
+  height: 48px;
+  z-index: 193;
+  border-radius: 40px;
+}
+.desktop-page .span-akkaunt{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 194;
+}
+.desktop-page .links-download{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 195;
+}
+.desktop-page .span-skachat{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 196;
+}
+.desktop-page .download{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 197;
+}
+.desktop-page .btn-button-67{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 70px;
+  height: 48px;
+  z-index: 198;
+  border-radius: 40px;
+}
+.desktop-page .app-store{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/7auMoMy2o5.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 199;
+  overflow: hidden;
+}
+.desktop-page .ios-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 200;
+}
+.desktop-page .btn-button-68{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 110px;
+  height: 48px;
+  z-index: 201;
+  border-radius: 40px;
+}
+.desktop-page .google-play{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/wK1jsUTQZE.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 202;
+  overflow: hidden;
+}
+.desktop-page .android-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 203;
+}
+.desktop-page .btn-button-69{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 140px;
+  height: 48px;
+  z-index: 204;
+  border-radius: 40px;
+}
+.desktop-page .android-tv{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/GqwPw54aHb.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 205;
+  overflow: hidden;
+}
+.desktop-page .android-tv-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 206;
+}
+.desktop-page .btn-button-6a{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 116px;
+  height: 48px;
+  z-index: 207;
+  border-radius: 40px;
+}
+.desktop-page .windows{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/QjQmA82Kcp.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 208;
+  overflow: hidden;
+}
+.desktop-page .windows-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 209;
+}
+.desktop-page .btn-button-6b{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 103px;
+  height: 48px;
+  z-index: 210;
+  border-radius: 40px;
+}
+.desktop-page .mac-os{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/Xw4hc3R0H4.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 211;
+  overflow: hidden;
+}
+.desktop-page .mac-os-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 212;
+}
+.desktop-page .btn-button-6c{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 90px;
+  height: 48px;
+  z-index: 213;
+  border-radius: 40px;
+}
+.desktop-page .linux{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/1T2zZNg6Fi.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 214;
+  overflow: hidden;
+}
+.desktop-page .linux-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 215;
+}
+.desktop-page .payments-links{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 216;
+}
+.desktop-page .payments-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 217;
+}
+.desktop-page .download-6d{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 218;
+}
+.desktop-page .btn-button-6e{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 77px;
+  height: 48px;
+  z-index: 219;
+  border-radius: 40px;
+}
+.desktop-page .sbp{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/AOKZaYoS2P.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 220;
+  overflow: hidden;
+}
+.desktop-page .sbp-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 221;
+}
+.desktop-page .btn-button-6f{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 110px;
+  height: 48px;
+  z-index: 222;
+  border-radius: 40px;
+}
+.desktop-page .sberpay{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/5uCL2SxdHH.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 223;
+  overflow: hidden;
+}
+.desktop-page .sberpay-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 224;
+}
+.desktop-page .btn-button-70{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 136px;
+  height: 48px;
+  z-index: 225;
+  border-radius: 40px;
+}
+.desktop-page .tpay{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/eLVkp92ZBn.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 226;
+  overflow: hidden;
+}
+.desktop-page .tinkoff-pay-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 227;
+}
+.desktop-page .btn-button-71{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 200px;
+  height: 48px;
+  z-index: 228;
+  border-radius: 40px;
+}
+.desktop-page .credit-card-outline{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/J1NUzMNdLU.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 229;
+  overflow: hidden;
+}
+.desktop-page .bank-card-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 230;
+}
+.desktop-page .btn-button-72{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 167px;
+  height: 48px;
+  z-index: 231;
+  border-radius: 40px;
+}
+.desktop-page .tether{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/FDYgbFvu2r.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 232;
+  overflow: hidden;
+}
+.desktop-page .cryptocurrency-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 233;
+}
+.desktop-page .support{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  height: 184px;
+  z-index: 234;
+}
+.desktop-page .support-button{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 235;
+}
+.desktop-page .btn-button-73{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 152px;
+  height: 48px;
+  padding: 0 16px 0 16px;
+  background: #fdfdfd;
+  z-index: 236;
+  border-radius: 40px;
+}
+.desktop-page .telegram{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #1e2025;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 237;
+}
+.desktop-page .telegram-button{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/5ZnyAAKkCy.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 238;
+  overflow: hidden;
+}
+.desktop-page .documents{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  position: relative;
+  min-height: 0;
+  z-index: 239;
+}
+.desktop-page .documents-button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 119px;
+  height: 40px;
+  z-index: 240;
+  border-radius: 40px;
+}
+.desktop-page .public-offer-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 241;
+}
+.desktop-page .btn-button-74{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 199px;
+  height: 40px;
+  z-index: 242;
+  border-radius: 40px;
+}
+.desktop-page .user-agreement-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 243;
+}
+.desktop-page .trademark{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  padding: 16px 0 0 0;
+  border-bottom: 1px solid #2e3139;
+  z-index: 244;
+}
+.desktop-page .copyright-text{
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 245;
+}

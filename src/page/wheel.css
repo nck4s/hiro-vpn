@@ -1,0 +1,487 @@
+.wheel-shell {
+  position: relative;
+}
+
+.wheel-game {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: #fdfdfd;
+}
+
+.wheel-game__header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.wheel-game__header-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 88px;
+}
+
+.wheel-game__title {
+  color: #fdfdfd;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.32px;
+  text-transform: uppercase;
+}
+
+.wheel-game__subtitle {
+  width: 100%;
+  max-width: 528px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.2px;
+}
+
+.wheel-game__badge {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 72px;
+  height: 72px;
+  transform: translateY(-50%);
+}
+
+.wheel-game__badge-ring {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(255, 6, 51, 0.95) 0%, rgba(255, 6, 51, 0.45) 60%, rgba(255, 6, 51, 0) 80%);
+  -webkit-mask-image: radial-gradient(circle, #000 66%, transparent 67%);
+  mask-image: radial-gradient(circle, #000 66%, transparent 67%);
+}
+
+.wheel-game__badge-image {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.wheel-game__reel {
+  position: relative;
+}
+
+.wheel-game__viewport {
+  position: relative;
+  overflow: hidden;
+}
+
+.wheel-game__track {
+  display: flex;
+  align-items: stretch;
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.12, 0.86, 0.16, 1);
+  will-change: transform;
+}
+
+.wheel-game__card {
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.wheel-game__card--lose .wheel-game__card-title,
+.wheel-game__card--lose .wheel-game__card-value,
+.wheel-game__card--free .wheel-game__card-title,
+.wheel-game__card--free .wheel-game__card-value,
+.wheel-game__card--discount .wheel-game__card-title,
+.wheel-game__card--discount .wheel-game__card-value {
+  color: #c3c2bd;
+}
+
+.wheel-game__card-title {
+  font-family: Alumni Sans, sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.24px;
+}
+
+.wheel-game__card-image {
+  width: 100%;
+  height: 120px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.wheel-game__card-value {
+  font-family: Kelly Slab, sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.wheel-game__focus-frame {
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--wheel-focus-width, 120px);
+  height: 100%;
+  transform: translateX(-50%);
+  border: 2px solid #ff0633;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.wheel-game__focus-frame::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -1px;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 13px solid transparent;
+  border-right: 13px solid transparent;
+  border-bottom: 42px solid #ff0633;
+}
+
+.wheel-game__spin-button {
+  width: 100%;
+  height: 48px;
+  border: 0;
+  border-radius: 40px;
+  background: #ff0633;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.32px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+.wheel-game__spin-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.wheel-game__spin-button:active:not(:disabled) {
+  transform: translateY(0) scale(0.99);
+}
+
+.wheel-game__spin-button:disabled {
+  cursor: wait;
+  opacity: 0.92;
+}
+
+.wheel-game__spin-icon {
+  width: 24px;
+  height: 24px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.wheel-game__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wheel-game__description {
+  margin: 0;
+  color: #fdfdfd;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.2px;
+}
+
+.wheel-game__progress {
+  position: relative;
+  height: 62px;
+  border: 1px solid rgba(84, 89, 100, 0.4);
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr) 64px;
+  align-items: center;
+  justify-items: center;
+  background: rgba(30, 32, 37, 0.7);
+  overflow: hidden;
+}
+
+.wheel-game__progress-fill {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 120px;
+  height: 31px;
+  transform: translateY(-50%);
+  background: #ff0633;
+}
+
+.wheel-game__progress-day {
+  position: relative;
+  z-index: 1;
+  color: #fdfdfd;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.32px;
+}
+
+.wheel-game__progress-gift {
+  position: relative;
+  z-index: 1;
+  width: 48px;
+  height: 48px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.wheel-game--desktop {
+  --wheel-focus-width: 120px;
+}
+
+.wheel-game--mobile {
+  --wheel-focus-width: 92px;
+}
+
+.wheel-game--mobile .wheel-game__header-text {
+  padding-right: 84px;
+}
+
+.wheel-game--mobile .wheel-game__title {
+  font-size: 32px;
+}
+
+.wheel-game--mobile .wheel-game__subtitle {
+  max-width: 295px;
+}
+
+.wheel-game--mobile .wheel-game__card {
+  padding: 12px 0;
+}
+
+.wheel-game--mobile .wheel-game__card-title {
+  font-size: 20px;
+}
+
+.wheel-game--mobile .wheel-game__card-image {
+  height: 96px;
+}
+
+.wheel-game--mobile .wheel-game__card-value {
+  font-size: 24px;
+}
+
+.wheel-game--mobile .wheel-game__spin-button {
+  font-size: 24px;
+}
+
+.wheel-game--mobile .wheel-game__description {
+  font-size: 20px;
+}
+
+.wheel-game--mobile .wheel-game__progress {
+  grid-template-columns: repeat(6, 1fr) 48px;
+}
+
+.wheel-game--mobile .wheel-game__progress-fill {
+  width: 82px;
+  height: 24px;
+}
+
+.wheel-game--mobile .wheel-game__progress-day {
+  font-size: 24px;
+}
+
+.wheel-game--mobile .wheel-game__progress-gift {
+  width: 36px;
+  height: 36px;
+}
+
+.reward-modal__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 8, 12, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+  backdrop-filter: blur(3px);
+}
+
+.reward-modal {
+  width: min(476px, 100%);
+  background: #1e2025;
+  border-radius: 28px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  animation: rewardModalPop 0.28s ease;
+}
+
+.reward-modal__title {
+  width: 100%;
+  color: #fdfdfd;
+  text-align: center;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.44px;
+}
+
+.reward-modal__prize {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.reward-modal__prize-kind {
+  color: #fdfdfd;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.24px;
+}
+
+.reward-modal__prize-image {
+  width: 120px;
+  height: 120px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.reward-modal__prize-value {
+  color: #fdfdfd;
+  font-family: Kelly Slab, sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.reward-modal__note {
+  width: 100%;
+  text-align: center;
+  color: #fdfdfd;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.24px;
+}
+
+.reward-modal__button {
+  width: 100%;
+  height: 48px;
+  border: 0;
+  border-radius: 40px;
+  background: #ff0633;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+  color: #fdfdfd;
+  font-family: Alumni Sans, sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.32px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.reward-modal__button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.reward-modal__button:active {
+  transform: translateY(0) scale(0.99);
+}
+
+@keyframes rewardModalPop {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .reward-modal {
+    width: min(320px, 100%);
+    border-radius: 24px;
+    padding: 24px 16px;
+  }
+
+  .reward-modal__title {
+    font-size: 36px;
+  }
+
+  .reward-modal__prize {
+    gap: 4px;
+  }
+
+  .reward-modal__prize-kind {
+    font-size: 20px;
+  }
+
+  .reward-modal__prize-image {
+    width: 96px;
+    height: 96px;
+  }
+
+  .reward-modal__prize-value {
+    font-size: 24px;
+  }
+
+  .reward-modal__note {
+    font-size: 20px;
+  }
+
+  .reward-modal__button {
+    font-size: 24px;
+  }
+}

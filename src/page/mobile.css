@@ -1,0 +1,3331 @@
+:root{
+  --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+}
+
+.mobile-page .main-container{
+  overflow: hidden;
+}
+
+.mobile-page .main-container, .mobile-page .main-container *{
+  box-sizing: border-box;
+}
+
+.mobile-page input, .mobile-page select, .mobile-page textarea, .mobile-page button{
+  outline: 0;
+}
+
+.mobile-page .main-container{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  position: relative;
+  width: 375px;
+  margin: 0 auto;
+  padding: 0 16px 0 16px;
+  background: #1e2025;
+  overflow: hidden;
+}
+.mobile-page .int-header{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  min-width: 0;
+  height: 80px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  overflow: hidden;
+}
+.mobile-page .head{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+.mobile-page .btn-ico{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  width: 44px;
+  padding: 10px 10px 10px 10px;
+  z-index: 2;
+}
+.mobile-page .icons-menu{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/YYNz4EfJxY.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 3;
+  overflow: hidden;
+}
+.mobile-page .logo{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 118px;
+  z-index: 4;
+}
+.mobile-page .hiro{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  width: 100px;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 44px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  z-index: 5;
+}
+.mobile-page .vpn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 18px;
+  height: 36px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 18px;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(-90deg);
+  z-index: 6;
+}
+.mobile-page .btn-button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 64px;
+  height: 48px;
+  z-index: 7;
+  border-radius: 40px;
+}
+.mobile-page .button-ru{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 8;
+}
+.mobile-page .icons-arrow{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/b2141eb4YM.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 9;
+  overflow: hidden;
+}
+.mobile-page .list{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  padding: 0 16px 24px 16px;
+  background: #1e2025;
+  z-index: 10;
+}
+.mobile-page .btn-button-1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 11;
+  border-radius: 40px;
+}
+.mobile-page .button-tariffs{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 12;
+}
+.mobile-page .btn-button-2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 13;
+  border-radius: 40px;
+}
+.mobile-page .button-faq{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 14;
+}
+.mobile-page .btn-button-3{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 15;
+  border-radius: 40px;
+}
+.mobile-page .button-blog{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 16;
+}
+.mobile-page .btn-button-4{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 17;
+  border-radius: 40px;
+}
+.mobile-page .button-routers{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 18;
+}
+.mobile-page .btn-button-5{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 19;
+  border-radius: 40px;
+}
+.mobile-page .button-partners{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 20;
+}
+.mobile-page .btn-button-6{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  z-index: 21;
+  border-radius: 40px;
+}
+.mobile-page .button-account{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 22;
+}
+.mobile-page .btn-button-7{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 48px;
+  padding: 0 24px 0 24px;
+  background: #ff0633;
+  z-index: 23;
+  border-radius: 40px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .button-download{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 24;
+}
+.mobile-page .scroll{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  min-width: 0;
+  z-index: 25;
+}
+.mobile-page .block{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 32px;
+  position: relative;
+  padding: 40px 0 40px 0;
+  z-index: 26;
+}
+.mobile-page .account{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 44px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 27;
+}
+.mobile-page .header{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 28;
+}
+.mobile-page .quests{
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 44px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 29;
+}
+.mobile-page .btn-ico-8{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  width: 44px;
+  padding: 10px 10px 10px 10px;
+  z-index: 30;
+}
+.mobile-page .icons-close{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/iA8YPtHhEc.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 31;
+  overflow: hidden;
+}
+.mobile-page .list-9{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 32px;
+  position: relative;
+  z-index: 32;
+}
+.mobile-page .list-a{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  z-index: 33;
+}
+.mobile-page .gift{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 24px 24px 24px 24px;
+  border: 2px solid #2e3139;
+  z-index: 34;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .body{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 35;
+}
+.mobile-page .inf{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 36;
+}
+.mobile-page .wheel-of-fortune{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 37;
+}
+.mobile-page .try-your-luck{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 38;
+}
+.mobile-page .img{
+  flex-shrink: 0;
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  top: 50%;
+  right: 0;
+  transform: translate(0, -50%);
+  z-index: 39;
+}
+.mobile-page .mask-group{
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  top: -6px;
+  left: -6px;
+  z-index: 40;
+  -webkit-mask-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/ys7R8F0b3B.png);
+  -webkit-mask-size: cover;
+}
+.mobile-page .rectangle{
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  top: 50%;
+  left: 50%;
+  background: #ff0633;
+  transform: translate(-50%, -50%);
+  z-index: 41;
+}
+.mobile-page .img-b{
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  top: 50%;
+  left: 50%;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/8FqWC1Kcew.png)
+    no-repeat center;
+  background-size: cover;
+  transform: translate(-50%, -50%);
+  z-index: 42;
+  overflow: hidden;
+}
+.mobile-page .list-gifts{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 43;
+}
+.mobile-page .cards-gifts{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #ff0633;
+  z-index: 44;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.15);
+}
+.mobile-page .free-discount{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 45;
+}
+.mobile-page .day{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/SVMStSMVHC.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 46;
+}
+.mobile-page .text-10{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 47;
+}
+.mobile-page .cards-gifts-c{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 48;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .free{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 49;
+}
+.mobile-page .img-d{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/fwyJjt4vyG.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 50;
+}
+.mobile-page .text-12{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 51;
+}
+.mobile-page .cards-gifts-e{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 52;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .discount{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 53;
+}
+.mobile-page .img-f{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/EJkCQid9zB.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 54;
+}
+.mobile-page .text-14{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 55;
+}
+.mobile-page .cards-gifts-10{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 56;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .discount-11{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 57;
+}
+.mobile-page .img-12{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/S7QfSikAbY.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 58;
+}
+.mobile-page .text-16{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 59;
+}
+.mobile-page .cards-gifts-13{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 60;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .free-14{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 61;
+}
+.mobile-page .img-15{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/Eg1xevQB75.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 62;
+}
+.mobile-page .text-18{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 63;
+}
+.mobile-page .union{
+  flex-shrink: 0;
+  position: absolute;
+  width: 120px;
+  height: 208px;
+  top: 50%;
+  left: 50%;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/DukVpNJxjH.png)
+    no-repeat center;
+  background-size: cover;
+  transform: translate(-49.58%, -50%);
+  z-index: 80;
+}
+.mobile-page .cards-gifts-16{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 64;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .discount-17{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 65;
+}
+.mobile-page .img-18{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/eEzEE2y6in.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 66;
+}
+.mobile-page .text-1a{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 67;
+}
+.mobile-page .cards-gifts-19{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 68;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .try{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 69;
+}
+.mobile-page .img-1a{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/zSmNTRdnBp.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 70;
+}
+.mobile-page .tomorrow{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 71;
+}
+.mobile-page .cards-gifts-1b{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 72;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .discount-1c{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 73;
+}
+.mobile-page .img-1d{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/ZqQ47m301O.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 74;
+}
+.mobile-page .text-1e{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 75;
+}
+.mobile-page .cards-gifts-1e{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  padding: 16px 0 16px 0;
+  background: #1e2025;
+  border: 1px solid #c3c2bd;
+  z-index: 76;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .discount-1f{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 77;
+}
+.mobile-page .img-20{
+  flex-shrink: 0;
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/OOEtS3pLZM.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 78;
+}
+.mobile-page .text-20{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 79;
+}
+.mobile-page .list-btn{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 81;
+}
+.mobile-page .btn-button-21{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 16px;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  background: #ff0633;
+  z-index: 82;
+  border-radius: 40px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .try-luck{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 83;
+}
+.mobile-page .icons-featured-seasonal-and-gifts{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/OodMas8PCL.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 84;
+  overflow: hidden;
+}
+.mobile-page .days{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 85;
+}
+.mobile-page .spin-wheel{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 60px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 86;
+}
+.mobile-page .progress-days{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  border: 1px solid #2e3139;
+  z-index: 87;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.mobile-page .progress-bar{
+  flex-shrink: 0;
+  position: absolute;
+  width: 54px;
+  top: 21px;
+  bottom: 21px;
+  left: -1px;
+  background: #ff0633;
+  z-index: 88;
+}
+.mobile-page .day-22{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 89;
+}
+.mobile-page .day-1{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 90;
+}
+.mobile-page .day-23{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 91;
+}
+.mobile-page .day-2{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 92;
+}
+.mobile-page .day-24{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 93;
+}
+.mobile-page .day-3{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 94;
+}
+.mobile-page .day-25{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 95;
+}
+.mobile-page .day-4{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 96;
+}
+.mobile-page .day-26{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 97;
+}
+.mobile-page .span{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 98;
+}
+.mobile-page .day-27{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  gap: 10px;
+  position: relative;
+  z-index: 99;
+}
+.mobile-page .span-28{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 44px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 100;
+}
+.mobile-page .final{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  position: relative;
+  z-index: 101;
+}
+.mobile-page .span-29{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  width: 44.429px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 0.44px;
+  z-index: 103;
+}
+.mobile-page .img-2a{
+  flex-shrink: 0;
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  top: 50%;
+  left: 50%;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/hZBjYa8sdh.png)
+    no-repeat center;
+  background-size: cover;
+  transform: translate(-48.54%, -50%);
+  z-index: 102;
+}
+.mobile-page .share{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 0 24px 24px 24px;
+  background: #fdfdfd;
+  z-index: 104;
+}
+.mobile-page .body-2b{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  z-index: 105;
+}
+.mobile-page .head-2c{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 106;
+}
+.mobile-page .btn-button-2d{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 107;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .span-button{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 108;
+}
+.mobile-page .text-2b{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 109;
+}
+.mobile-page .text-2c{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 140px;
+  color: #2e3139;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 110;
+}
+.mobile-page .btn-button-2e{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  height: 40px;
+  padding: 8px 16px 8px 16px;
+  background: #ff0633;
+  z-index: 111;
+  border-radius: 40px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .span-button-2f{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 112;
+}
+.mobile-page .list-30{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  z-index: 113;
+}
+.mobile-page .share-31{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 114;
+  border-radius: 8px;
+}
+.mobile-page .body-32{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  z-index: 115;
+}
+.mobile-page .head-33{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 116;
+}
+.mobile-page .btn-button-34{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 117;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .span-button-35{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 118;
+}
+.mobile-page .text-2f{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 119;
+}
+.mobile-page .text-30{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 120;
+}
+.mobile-page .btn-button-36{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 121;
+  border-radius: 40px;
+}
+.mobile-page .span-button-37{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 122;
+}
+.mobile-page .share-38{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 123;
+  border-radius: 8px;
+}
+.mobile-page .body-39{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  z-index: 124;
+}
+.mobile-page .head-3a{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 125;
+}
+.mobile-page .btn-button-3b{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 126;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .span-button-3c{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 127;
+}
+.mobile-page .text-33{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 128;
+}
+.mobile-page .text-34{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 129;
+}
+.mobile-page .btn-button-3d{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 130;
+  border-radius: 40px;
+}
+.mobile-page .span-button-3e{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 131;
+}
+.mobile-page .icons-share{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/znszxvRcys.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 132;
+}
+.mobile-page .share-3f{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 133;
+  border-radius: 8px;
+}
+.mobile-page .body-40{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  z-index: 134;
+}
+.mobile-page .head-41{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 135;
+}
+.mobile-page .btn-button-42{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 136;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .span-button-43{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 137;
+}
+.mobile-page .text-37{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 138;
+}
+.mobile-page .text-38{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 60px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 139;
+}
+.mobile-page .btn-button-44{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 140;
+  border-radius: 40px;
+}
+.mobile-page .span-button-45{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 141;
+}
+.mobile-page .icons-google-play{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/DbSnU72oSv.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 142;
+  overflow: hidden;
+}
+.mobile-page .share-46{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 143;
+  border-radius: 8px;
+}
+.mobile-page .body-47{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  z-index: 144;
+}
+.mobile-page .head-48{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 145;
+}
+.mobile-page .btn-button-49{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 146;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .span-button-4a{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 147;
+}
+.mobile-page .span-google-maps{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 148;
+}
+.mobile-page .span-share-impression{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 149;
+}
+.mobile-page .btn-button-4b{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 150;
+  border-radius: 40px;
+}
+.mobile-page .span-rate{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 151;
+}
+.mobile-page .share-4c{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 152;
+  border-radius: 8px;
+}
+.mobile-page .body-4d{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  z-index: 153;
+}
+.mobile-page .head-4e{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 154;
+}
+.mobile-page .btn-button-4f{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 155;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .span-button-50{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 156;
+}
+.mobile-page .span-yandex-maps{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 64px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.32px;
+  z-index: 157;
+}
+.mobile-page .span-share-impression-51{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 158;
+}
+.mobile-page .btn-button-52{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 159;
+  border-radius: 40px;
+}
+.mobile-page .span-rate-53{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 160;
+}
+.mobile-page .share-54{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 0 24px 24px 24px;
+  border: 1px solid #2e3139;
+  z-index: 161;
+  border-radius: 8px;
+}
+.mobile-page .body-55{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  z-index: 162;
+}
+.mobile-page .head-56{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 4px;
+  position: relative;
+  z-index: 163;
+}
+.mobile-page .btn-button-57{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+  position: relative;
+  width: 76px;
+  padding: 2px 8px 2px 8px;
+  background: #ff0633;
+  z-index: 164;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+.mobile-page .span-button-58{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 165;
+}
+.mobile-page .span-subscribe-tg{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 32px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.32px;
+  z-index: 166;
+}
+.mobile-page .span-subscribe-channel{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  width: 295px;
+  height: 60px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  letter-spacing: 0.2px;
+  z-index: 167;
+}
+.mobile-page .btn-button-59{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  padding: 8px 16px 8px 16px;
+  background: #fdfdfd;
+  z-index: 168;
+  border-radius: 40px;
+}
+.mobile-page .span-subscribe{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #1e2025;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 169;
+}
+.mobile-page .icons-telegram{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/4RA378Qpar.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 170;
+  overflow: hidden;
+}
+.mobile-page .int-footer{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  padding: 40px 0 24px 0;
+  background: #1e2025;
+  border-right: 2px solid #2e3139;
+  border-bottom: 2px solid #2e3139;
+  border-left: 2px solid #2e3139;
+  z-index: 171;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+}
+.mobile-page .list-5a{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 24px;
+  position: relative;
+  padding: 0 16px 0 16px;
+  z-index: 172;
+}
+.mobile-page .links-page{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 173;
+}
+.mobile-page .logo-5b{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  width: 65px;
+  z-index: 174;
+}
+.mobile-page .span-hiro{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  width: 55px;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  z-index: 175;
+}
+.mobile-page .span-vpn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  width: 10px;
+  height: 20px;
+  color: #c3c2bd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 9.818181991577148px;
+  font-weight: 400;
+  line-height: 9.818px;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(-90deg);
+  z-index: 176;
+}
+.mobile-page .links{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 177;
+}
+.mobile-page .btn-button-5c{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 33px;
+  height: 48px;
+  z-index: 178;
+  border-radius: 40px;
+}
+.mobile-page .span-faq{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 179;
+}
+.mobile-page .btn-button-5d{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 71px;
+  height: 48px;
+  z-index: 180;
+  border-radius: 40px;
+}
+.mobile-page .span-tariffs{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 181;
+}
+.mobile-page .btn-button-5e{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 42px;
+  height: 48px;
+  z-index: 182;
+  border-radius: 40px;
+}
+.mobile-page .span-blog{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 183;
+}
+.mobile-page .btn-button-5f{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 74px;
+  height: 48px;
+  z-index: 184;
+  border-radius: 40px;
+}
+.mobile-page .span-routers{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 185;
+}
+.mobile-page .btn-button-60{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 99px;
+  height: 48px;
+  z-index: 186;
+  border-radius: 40px;
+}
+.mobile-page .span-partners{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 187;
+}
+.mobile-page .btn-button-61{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 75px;
+  height: 48px;
+  z-index: 188;
+  border-radius: 40px;
+}
+.mobile-page .span-account{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 189;
+}
+.mobile-page .links-download{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 190;
+}
+.mobile-page .span-download{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 191;
+}
+.mobile-page .download{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 192;
+}
+.mobile-page .btn-button-62{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 70px;
+  height: 48px;
+  z-index: 193;
+  border-radius: 40px;
+}
+.mobile-page .icons-app-store{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/pKoO6dPNM4.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 194;
+  overflow: hidden;
+}
+.mobile-page .button-ios{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 195;
+}
+.mobile-page .btn-button-63{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 110px;
+  height: 48px;
+  z-index: 196;
+  border-radius: 40px;
+}
+.mobile-page .icons-google-play-64{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/SibhS74P6L.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 197;
+  overflow: hidden;
+}
+.mobile-page .button-android{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 198;
+}
+.mobile-page .btn-button-65{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 140px;
+  height: 48px;
+  z-index: 199;
+  border-radius: 40px;
+}
+.mobile-page .icons-androidtv{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/du0tSU3kZK.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 200;
+  overflow: hidden;
+}
+.mobile-page .button-android-tv{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 201;
+}
+.mobile-page .btn-button-66{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 116px;
+  height: 48px;
+  z-index: 202;
+  border-radius: 40px;
+}
+.mobile-page .icons-windows{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/0fO2iTNttp.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 203;
+  overflow: hidden;
+}
+.mobile-page .button-windows{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 204;
+}
+.mobile-page .btn-button-67{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 103px;
+  height: 48px;
+  z-index: 205;
+  border-radius: 40px;
+}
+.mobile-page .icons-mac-os{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/DVZZ0Grjqb.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 206;
+  overflow: hidden;
+}
+.mobile-page .button-mac-os{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 207;
+}
+.mobile-page .btn-button-68{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 90px;
+  height: 48px;
+  z-index: 208;
+  border-radius: 40px;
+}
+.mobile-page .icons-linux{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/d4O0oAwuJY.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 209;
+  overflow: hidden;
+}
+.mobile-page .button-linux{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 210;
+}
+.mobile-page .links-payments{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 211;
+}
+.mobile-page .text-55{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 212;
+}
+.mobile-page .download-69{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 213;
+}
+.mobile-page .btn-button-6a{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 77px;
+  height: 48px;
+  z-index: 214;
+  border-radius: 40px;
+}
+.mobile-page .icons-sbp{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/9DcWguPWNe.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 215;
+  overflow: hidden;
+}
+.mobile-page .button-sbp{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 216;
+}
+.mobile-page .btn-button-6b{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 110px;
+  height: 48px;
+  z-index: 217;
+  border-radius: 40px;
+}
+.mobile-page .icons-sberpay{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/3YEkRJJw6i.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 218;
+  overflow: hidden;
+}
+.mobile-page .button-sberpay{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 219;
+}
+.mobile-page .btn-button-6c{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 136px;
+  height: 48px;
+  z-index: 220;
+  border-radius: 40px;
+}
+.mobile-page .icons-tpay{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/DovnVPefzd.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 221;
+  overflow: hidden;
+}
+.mobile-page .button-tinkoff-pay{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 222;
+}
+.mobile-page .btn-button-6d{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 200px;
+  height: 48px;
+  z-index: 223;
+  border-radius: 40px;
+}
+.mobile-page .icons-credit-card-outline{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/mOmYraifmw.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 224;
+  overflow: hidden;
+}
+.mobile-page .text-59{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 225;
+}
+.mobile-page .btn-button-6e{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 167px;
+  height: 48px;
+  z-index: 226;
+  border-radius: 40px;
+}
+.mobile-page .icons-tether{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/bXeFUg6BAU.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 227;
+  overflow: hidden;
+}
+.mobile-page .text-5a{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 228;
+}
+.mobile-page .support{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  z-index: 229;
+}
+.mobile-page .text-5b{
+  align-self: stretch;
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 24px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.24px;
+  z-index: 230;
+}
+.mobile-page .btn-button-6f{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 152px;
+  height: 48px;
+  padding: 0 16px 0 16px;
+  background: #fdfdfd;
+  z-index: 231;
+  border-radius: 40px;
+}
+.mobile-page .button-telegram{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #1e2025;
+  font-family: Kelly Slab, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  z-index: 232;
+}
+.mobile-page .icons-telegram-70{
+  flex-shrink: 0;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-04-08/3BDKGvYLrE.png)
+    no-repeat center;
+  background-size: cover;
+  z-index: 233;
+  overflow: hidden;
+}
+.mobile-page .documents{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 234;
+}
+.mobile-page .btn-button-71{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 119px;
+  height: 40px;
+  z-index: 235;
+  border-radius: 40px;
+}
+.mobile-page .text-5d{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 236;
+}
+.mobile-page .btn-button-72{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 16px;
+  position: relative;
+  width: 199px;
+  height: 40px;
+  z-index: 237;
+  border-radius: 40px;
+}
+.mobile-page .text-5e{
+  flex-shrink: 0;
+  flex-basis: auto;
+  position: relative;
+  height: 20px;
+  color: #fdfdfd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+  z-index: 238;
+}
+.mobile-page .trademark{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  padding: 16px 0 0 0;
+  border-bottom: 1px solid #2e3139;
+  z-index: 239;
+}
+.mobile-page .text-5f{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 0;
+  position: relative;
+  width: 343px;
+  height: 40px;
+  color: #c3c2bd;
+  font-family: Alumni Sans, var(--default-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: center;
+  letter-spacing: 0.2px;
+  z-index: 240;
+}
